@@ -1,136 +1,195 @@
-<!DOCTYPE html>
+html
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Notes &amp; Practice — Jingqi Shao</title>
-  <meta name="description" content="Weekly notes and small projects for COMM5780M by Jingqi Shao, also known as Sylvia.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Digital Explorations | Jingqi Shao</title>
+<meta content="Weekly notes and small projects for COMM5780M by Jingqi Shao, also known as Sylvia." name="description"/>
+<link href="style.css" rel="stylesheet"/>
 </head>
 <body id="top">
-  <header>
-    <a class="name" href="#top">Jingqi Shao</a>
-    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#journal">Journal</a><a href="#work">Work</a></nav>
-  </header>
-  <main>
-    <section class="intro" aria-labelledby="page-title">
-      <p class="label">COMM5780M / Digital Practices / 2026/27</p>
-      <h1 id="page-title">Notes &amp; Practice</h1>
-      <p class="introduction">I’m Jingqi, also known as Sylvia. I have a background in public art and I’m now learning about digital media. Here, I share my weekly notes, small projects and ideas as I practise making webpages.</p>
-      <p class="note">Notes, experiments and things I’m still figuring out.</p>
-    </section>
-    <section id="about">
-      <h2>About me</h2>
-      <p>I’m studying MA Digital Media at the University of Leeds. I’m interested in visual design and interaction. I have used SketchUp and Lumion for spatial design, and TouchDesigner for digital creative work. I’m now learning HTML and CSS.</p>
-      <p>I also enjoy Formula 1. I wanted a small detail from that interest to appear here, so I chose five red circles, inspired by the lights at the start of a race.</p>
-      <div class="lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-      <figure class="race-photo">
-        <img src="race-september-2026.jpg" alt="Several Formula 1 cars racing through a corner at Baku in September 2026">
-        <figcaption>Azerbaijan Grand Prix / 26 September 2026<br>Photo: <a href="https://commons.wikimedia.org/wiki/File:Formula_1_2026_Azerbaijan_Grand_Prix_1.jpg">President.az / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Unmodified.</figcaption>
-      </figure>
-    </section>
-    <section id="journal">
-      <h2>Weekly journal</h2>
-      <p>Small experiments, what worked and what I learned.</p>
-      <nav class="week-links" aria-label="Weekly entries">
-        <a href="#week-02">Week 02 · Making a website</a>
-        <a href="#week-03">Week 03 · Web scraping</a>
-        <a href="#week-04">Week 04 · Data collection</a>
-        <a href="#week-05">Week 05 · Data visualisation</a>
-        <a href="#week-06">Week 06 · Algorithmic identity</a>
-      </nav>
-      <article id="week-02">
-        <p class="label">Week 02 / 8 October 2026</p>
-        <h3>Making my first website</h3>
-        <p>This was my first time making a webpage. In the workshop, we tried CampusPress and learned some basic HTML and CSS. I chose GitHub Pages because I want to try changing the design myself.</p>
-        <p>After class, I read the instructions carefully and practised using HTML and CSS. CampusPress has themes that are already available, while HTML and CSS let us change more things. This helped me see how different tools affect what we can make.</p>
-        <p>This is my first version. I would like to try different designs and add more of my work as I learn.</p>
-      </article>
-      <article id="week-03">
-        <p class="label">Week 03 / 15 October 2026</p>
-        <h3>Web scraping with BBC iPlayer</h3>
-        <p class="entry-summary">Learning two scraping methods and trying Python with BBC iPlayer.</p>
-        <div class="entry-details"><span>Method: Python / Google Colab</span><span>Source: BBC iPlayer homepage</span></div>
-        <h4>What we learned this week</h4>
-        <p>This week, we learned two ways to collect information from webpages. Chris used BBC iPlayer to show how programme titles and descriptions can be saved as a dataset. He also explained how the size and position of programme cards can make some programmes easier to notice.</p>
-        <p><strong>Web Scraper extension:</strong> We learned how to create a sitemap in Chrome, add selectors and preview the selected content. The tool can first find each programme card, then find the title inside it. The results can be exported as a CSV file.</p>
-        <p><strong>Python and Google Colab:</strong> We also learned how to run a Python script in a notebook. The example uses Requests to get the webpage and Beautiful Soup to find information in its HTML. It collects titles and descriptions, which can then be saved as a text or CSV file.</p>
-        <h4>What I tried</h4>
-        <p>I used the workshop’s Google Colab notebook to collect titles and descriptions from BBC iPlayer. I ran the code and checked the results. It collected 106 records, including some repeated programmes. I then opened the data in a spreadsheet.</p>
-        <figure class="dataset-figure">
-          <img src="week-3-bbc-results.png" loading="lazy" alt="Spreadsheet of scraped BBC iPlayer records, with Title and Description columns. The description labels include programme names, categories and, for some entries, durations.">
-        </figure>
-        <p class="reference">Source: <a href="https://www.bbc.co.uk/iplayer">BBC iPlayer</a></p>
-        <h4>What I learned</h4>
-        <p>Both methods use the webpage’s structure to find information. We used Inspect in Chrome to look at HTML tags and class names. I learned to preview the results and check whether they match what I wanted. I also practised running the Python example in Colab and opening the results in a spreadsheet.</p>
-      </article>
-      <article id="week-04">
-        <p class="label">Week 04 / 22 October 2026</p>
-        <h3>Collecting data about university AI policies</h3>
-        <p class="entry-summary">Choosing a topic and turning written guidance into categories.</p>
-        <div class="entry-details"><span>Method: Manual data collection</span><span>Sources: Official university guidance</span></div>
-        <h4>What we did this week</h4>
-        <p>Our group chose the data analysis company scenario. We wanted to explore how UK universities explain acceptable and unacceptable uses of generative AI in assessments. We first discussed our topic, ethical questions and possible gaps in the data, before deciding where to look.</p>
-        <p>We chose five universities: Oxford, Cambridge, Imperial College London, UCL and LSE. Our table includes AI brainstorming, AI grammar checking, AI-generated content, policy level and source links.</p>
-        <figure class="dataset-figure">
-          <a class="dataset-link" href="week-4-group-discussion.png" target="_blank" rel="noopener">
-            <img src="week-4-group-discussion.png" loading="lazy" alt="Group 5 classroom discussion board showing research topics, ethical considerations, data gaps, variables and initial coding ideas.">
-          </a>
-          <figcaption>Our group discussion in class: choosing a topic and planning data collection. Click the image to enlarge.</figcaption>
-        </figure>
-        <h4>My contribution</h4>
-        <p>I was responsible for Cambridge and Imperial College London. I looked for official guidance and helped classify the information. We used numerical codes for permitted, conditional, prohibited and unclear uses.</p>
-        <p>Some information was easier to find in department guidance than in general university guidance. For example, Cambridge’s Faculty of Classics discusses grammar suggestions. One Imperial source was an older Earth Science and Engineering handbook. I needed to note the department and year rather than treat these as rules for everyone.</p>
-        <h4>What I learned</h4>
-        <p>It was not always easy to put a policy into one category. A rule could depend on the department or the assignment. I learned that unclear does not mean prohibited, and that source links and short notes help explain our choices.</p>
-        <p>Our table describes the guidance we found. It does not show how students actually use AI or whether the rules work well.</p>
-        <h4>Next step</h4>
-        <p>We will check our categories together and use the group dataset in the data visualisation workshop.</p>
-      </article>
-      <article id="week-05">
-        <p class="label">Week 05 / 29 October 2026</p>
-        <h3>Exploring data visualisation</h3>
-        <p class="entry-summary">Thinking about what data can show and how to present it clearly.</p>
-        <div class="entry-details"><span>Topic: Data visualisation</span><span>Tools introduced: Excel / Tableau Public</span></div>
-        <h4>What we learned this week</h4>
-        <p>We discussed the data we collected last week and the problems we found. Our group looked at AI policies from five UK universities. We found that the wording of some policies was unclear, which made it difficult to compare them.</p>
-        <p>We also learned about data visualisation. Holly showed us how charts can make information easier to understand. We looked at examples such as bar charts, pie charts and heatmaps, and learned that different charts are useful for different questions.</p>
-        <h4>Workshop practice</h4>
-        <p>In the workshop, we explored ways to make charts using Excel. We also discussed who a visualisation is for and what we want people to understand from it. I am still learning how to choose a suitable chart for different types of data.</p>
-        <h4>What I learned</h4>
-        <p>I learned that making a chart is not just about choosing colours or making something look nice. We need to check our data first and think about what it can and cannot tell us. For our AI policy topic, an unclear policy should not be treated as a rule that prohibits AI.</p>
-        <p>I would like to practise using Excel more and try a simple visualisation of our group data.</p>
-      </article>
-      <article id="week-06">
-        <p class="label">Week 06 / 5 November 2026</p>
-        <h3>Identity, algorithmic identity and representation</h3>
-        <p class="entry-summary">Thinking about how our online activities become data, and what gets lost when we put people into categories.</p>
-        <div class="entry-details"><span>Platform: Douyin</span><span>Activity: Looking at accounts and posts</span></div>
-        <h4>Data inputs and outputs</h4>
-        <p>This week, we explored the difference between the data we share and the categories a platform may create about us. Posts, likes, searches and viewing habits can become inputs. Recommendations and advertising categories can be outputs. For example, watching F1 videos might lead a platform to show more racing content, but this would only reflect one part of my interests.</p>
-        <p>I could look at visible content, but I could not see the full rules behind Douyin’s recommendations. I did not obtain a complete advertising profile, so I cannot confirm exactly which labels the platform uses for me. This helped me understand the limits of what users can access and explain.</p>
-        <h4>Looking at 32 Douyin accounts</h4>
-        <p>I chose 32 accounts that I follow on Douyin and looked at the posts they shared. I grouped the content using the 13 categories from the workshop. Some posts focused on friends or music, while others showed outfits, selfies and everyday life.</p>
-        <figure class="dataset-figure">
-          <a class="dataset-link" href="week-6-account-table.png" target="_blank" rel="noopener">
-            <img src="week-6-account-table.png" loading="lazy" alt="Screenshot of my Douyin account table, with account names and categories including outdoors, work, friends and lifestyle.">
-          </a>
-          <figcaption>My table for the Douyin account activity. Click the image to enlarge.</figcaption>
-        </figure>
-        <h4>What was difficult?</h4>
-        <p>Some posts could fit more than one category. A concert with friends could be Friends or Music/Sport/Film. I had to choose the main focus, so my own understanding affected the results. Lifestyle was also very broad: I used it for selfies, outfits and personal gaming posts, even though these are quite different.</p>
-        <h4>What I learned</h4>
-        <p>Putting posts into categories makes them easier to compare, but it also removes context. A person might post mostly about music without spending most of their life on music. The posts show what someone chooses to share, rather than a complete picture of their identity.</p>
-        <p class="reference">Reading: Cheney-Lippold, J. (2017), <em>We Are Data</em>, Introduction; Sumpter, D. (2018), <em>Outnumbered</em>, Chapter 3. Workshop: COMM5780M Week 6.</p>
-      </article>
-    </section>
-    <section id="work">
-      <h2>Work in progress</h2>
-      <p class="label">HTML / CSS</p>
-      <h3>My first portfolio website</h3>
-      <p>This website is a starting point. It now includes my first website experiment, a BBC iPlayer web-scraping exercise, notes on our group data-collection task, data visualisation, and a reflection on algorithmic identity. I will keep adding notes as I learn.</p>
-    </section>
-  </main>
-  <footer><span>Jingqi Shao / Sylvia</span><a href="#top">Back to top</a></footer>
+<header>
+<a class="name" href="#top">Jingqi Shao</a>
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#journal">Journal</a><a href="#work">Work</a></nav>
+</header>
+<main>
+<section aria-labelledby="page-title" class="intro">
+<p class="label">COMM5780M / Digital Practices / 2026/27</p>
+<h1 id="page-title">Digital Explorations</h1>
+<p class="introduction">I am Jingqi, also known as Sylvia. I studied public art and I am now learning about digital media. This website is where I share my class tasks and what I learned from them.</p>
+<p class="note">Notes, experiments and things I’m still figuring out.</p>
+</section>
+<section id="about">
+<h2>About me</h2>
+<p>I am studying for an MA in Digital Media at the University of Leeds. I like visual design and interaction. I have used SketchUp, Lumion and TouchDesigner. I am now learning HTML and CSS.</p>
+<p>I also enjoy Formula 1. I added five red circles to the page. They remind me of the lights at the start of a race.</p>
+<div aria-hidden="true" class="lights"><span></span><span></span><span></span><span></span><span></span></div>
+<figure class="race-photo">
+<img alt="Several Formula 1 cars racing through a corner at Baku in September 2026" src="race-september-2026.jpg"/>
+<figcaption>Azerbaijan Grand Prix / 26 September 2026<br/>Photo: <a href="https://commons.wikimedia.org/wiki/File:Formula_1_2026_Azerbaijan_Grand_Prix_1.jpg">President.az / Wikimedia Commons</a> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> Unmodified.</figcaption>
+</figure>
+</section>
+<section id="journal">
+<h2>Weekly journal</h2>
+<p>Small experiments, what worked and what I learned.</p>
+<nav aria-label="Weekly entries" class="week-links">
+<a href="#week-01">Week 01 Digital practices</a>
+<a href="#week-02">Week 02 Making a website</a>
+<a href="#week-03">Week 03 Web scraping</a>
+<a href="#week-04">Week 04 Data collection</a>
+<a href="#week-05">Week 05 Data visualisation</a>
+<a href="#week-06">Week 06 Algorithmic identity</a>
+<a href="#week-07">Week 07 Reflective pause</a>
+<a href="#week-08">Week 08 Sensory mapping</a>
+<a href="#week-09">Week 09 Sensing with plants</a>
+<a href="#week-10">Week 10 Interactive narratives</a>
+</nav>
+<article id="week-01">
+<p class="label">Week 01 / Introducing digital practices</p>
+<h3>Looking beyond the screen</h3>
+<p>In the first week, we looked at how technology and society shape each other. Technology affects what people do. People also shape how technology is made and used.</p>
+<p>This made me think about my own use of digital media. When I make a website, the tools affect what I can make. People also decide how those tools work. I want to think about who makes these decisions and who might be left out.</p>
+<p class="reference">Course reading: Baym, N.K. (2010), <em>Personal Connections in the Digital Age</em>, Chapter 2. Benjamin, R. (2019), <em>Race After Technology</em>.</p>
+</article>
+<article id="week-02">
+<p class="label">Week 02 / 8 October 2026</p>
+<h3>Making my first website</h3>
+<p>This was my first time making a webpage. In the workshop, we tried CampusPress and learned some basic HTML and CSS. I chose GitHub Pages because I want to try changing the design myself.</p>
+<p>After class, I read the instructions carefully and practised using HTML and CSS. CampusPress has themes that are already available, while HTML and CSS let us change more things. This helped me see how different tools affect what we can make.</p>
+<p>This is my first version. I would like to try different designs and add more of my work as I learn.</p>
+<h4>What making the page helped me notice</h4><p>Making this page helped me see that a website needs more than a design. It also needs files and a hosting service. I can change my HTML and CSS, but I still depend on GitHub Pages to keep the site online. This made me think about how the tools we use affect what we can make.</p></article>
+<article id="week-03">
+<p class="label">Week 03 / 15 October 2026</p>
+<h3>Web scraping with BBC iPlayer</h3>
+<p class="entry-summary">Learning two scraping methods and trying Python with BBC iPlayer.</p>
+<div class="entry-details"><span>Method: Python / Google Colab</span><span>Source: BBC iPlayer homepage</span></div>
+<h4>What we learned this week</h4>
+<p>This week, we learned two ways to collect information from webpages. Chris used BBC iPlayer to show how programme titles and descriptions can be saved as a dataset. He also explained how the size and position of programme cards can make some programmes easier to notice.</p>
+<p><strong>Web Scraper extension:</strong> We learned how to create a sitemap in Chrome, add selectors and preview the selected content. The tool can first find each programme card, then find the title inside it. The results can be exported as a CSV file.</p>
+<p><strong>Python and Google Colab:</strong> We also learned how to run a Python script in a notebook. The example uses Requests to get the webpage and Beautiful Soup to find information in its HTML. It collects titles and descriptions, which can then be saved as a text or CSV file.</p>
+<h4>What I tried</h4>
+<p>I used the workshop’s Google Colab notebook to collect titles and descriptions from BBC iPlayer. I ran the code and checked the results. It collected 106 records, including some repeated programmes. I then opened the data in a spreadsheet.</p>
+<figure class="dataset-figure">
+<img alt="Spreadsheet of scraped BBC iPlayer records, with Title and Description columns. The description labels include programme names, categories and, for some entries, durations." loading="lazy" src="week-3-bbc-results.png"/>
+</figure>
+<p class="reference">Source: <a href="https://www.bbc.co.uk/iplayer">BBC iPlayer</a></p>
+<h4>What I learned</h4>
+<p>Both methods use the webpage’s structure to find information. We used Inspect in Chrome to look at HTML tags and class names. I learned to preview the results and check whether they match what I wanted. I also practised running the Python example in Colab and opening the results in a spreadsheet.</p>
+<h4>A limit of the data I collected</h4><p>Some programmes appeared more than once. I needed to ask whether each row meant a different programme or another place on the page. The table also left out images and programme card sizes. It could not tell me which programmes were easiest to notice. This connects to the course reading by Venturini and Rogers on scraping. I need to think about what I chose to collect, as well as whether the code worked.</p></article>
+<article id="week-04">
+<p class="label">Week 04 / 22 October 2026</p>
+<h3>Collecting data about university AI policies</h3>
+<p class="entry-summary">Choosing a topic and turning written guidance into categories.</p>
+<div class="entry-details"><span>Method: Manual data collection</span><span>Sources: Official university guidance</span></div>
+<h4>What we did this week</h4>
+<p>Our group chose the data analysis company scenario. We wanted to explore how UK universities explain acceptable and unacceptable uses of generative AI in assessments. We first discussed our topic, ethical questions and possible gaps in the data, before deciding where to look.</p>
+<p>We chose five universities: Oxford, Cambridge, Imperial College London, UCL and LSE. Our table includes AI brainstorming, AI grammar checking, AI-generated content, policy level and source links.</p>
+<figure class="dataset-figure">
+<a class="dataset-link" href="week-4-group-discussion.png" rel="noopener" target="_blank">
+<img alt="Group 5 classroom discussion board showing research topics, ethical considerations, data gaps, variables and initial coding ideas." loading="lazy" src="week-4-group-discussion.png"/>
+</a>
+<figcaption>Our group discussion in class: choosing a topic and planning data collection. Click the image to enlarge.</figcaption>
+</figure>
+<h4>My contribution</h4>
+<p>I was responsible for Cambridge and Imperial College London. I looked for official guidance and helped classify the information. We used numerical codes for permitted, conditional, prohibited and unclear uses.</p>
+<p>Some information was easier to find in department guidance than in general university guidance. For example, Cambridge’s Faculty of Classics discusses grammar suggestions. One Imperial source was an older Earth Science and Engineering handbook. I needed to note the department and year rather than treat these as rules for everyone.</p>
+<h4>What I learned</h4>
+<p>It was not always easy to put a policy into one category. A rule could depend on the department or the assignment. I learned that unclear does not mean prohibited, and that source links and short notes help explain our choices.</p>
+<p>Our table describes the guidance we found. It does not show how students actually use AI or whether the rules work well.</p>
+<h4>Next step</h4>
+<p>We will check our categories together and use the group dataset in the data visualisation workshop.</p>
+<h4>Thinking about our categories</h4><p>Our categories affected which differences we could see. If we put an unclear rule in the prohibited category, the table would give the wrong message. This connects to the question of what gets counted in Data Feminism by D’Ignazio and Klein. The numbers need an explanation of how we made our choices.</p></article>
+<article id="week-05">
+<p class="label">Week 05 / 29 October 2026</p>
+<h3>Exploring data visualisation</h3>
+<p class="entry-summary">Thinking about what data can show and how to present it clearly.</p>
+<div class="entry-details"><span>Topic: Data visualisation</span><span>Tools introduced: Excel / Tableau Public</span></div>
+<h4>What we learned this week</h4>
+<p>We discussed the data we collected last week and the problems we found. Our group looked at AI policies from five UK universities. We found that the wording of some policies was unclear, which made it difficult to compare them.</p>
+<p>We also learned about data visualisation. Holly showed us how charts can make information easier to understand. We looked at examples such as bar charts, pie charts and heatmaps, and learned that different charts are useful for different questions.</p>
+<h4>Workshop practice</h4>
+<p>In the workshop, we explored ways to make charts using Excel. We also discussed who a visualisation is for and what we want people to understand from it. I am still learning how to choose a suitable chart for different types of data.</p>
+<h4>What I learned</h4>
+<p>I learned that making a chart is not just about choosing colours or making something look nice. We need to check our data first and think about what it can and cannot tell us. For our AI policy topic, an unclear policy should not be treated as a rule that prohibits AI.</p>
+<p>I would like to practise using Excel more and try a simple visualisation of our group data.</p>
+<h4>What a chart might hide</h4><p>A clear looking chart can hide problems in the data. We used numbers as category labels, but they were not scores. A larger number did not mean a stricter rule. We also needed to explain which department and year each rule came from. This connects to the course reading on data storytelling by Feigenbaum and Alamalhodaei. How we show the data affects what people understand from it.</p></article>
+<article id="week-06">
+<p class="label">Week 06 / 5 November 2026</p>
+<h3>Identity, algorithmic identity and representation</h3>
+<p class="entry-summary">Thinking about how our online activities become data, and what gets lost when we put people into categories.</p>
+<div class="entry-details"><span>Platform: Douyin</span><span>Activity: Looking at accounts and posts</span></div>
+<h4>Data inputs and outputs</h4>
+<p>This week, we explored the difference between the data we share and the categories a platform may create about us. Posts, likes, searches and viewing habits can become inputs. Recommendations and advertising categories can be outputs. For example, watching F1 videos might lead a platform to show more racing content, but this would only reflect one part of my interests.</p>
+<p>I could look at visible content, but I could not see the full rules behind Douyin’s recommendations. I did not obtain a complete advertising profile, so I cannot confirm exactly which labels the platform uses for me. This helped me understand the limits of what users can access and explain.</p>
+<h4>Looking at 32 Douyin accounts</h4>
+<p>I chose 32 accounts that I follow on Douyin and looked at the posts they shared. I grouped the content using the 13 categories from the workshop. Some posts focused on friends or music, while others showed outfits, selfies and everyday life.</p>
+<figure class="dataset-figure">
+<a class="dataset-link" href="week-6-account-table.png" rel="noopener" target="_blank">
+<img alt="Screenshot of my Douyin account table, with account names and categories including outdoors, work, friends and lifestyle." loading="lazy" src="week-6-account-table.png"/>
+</a>
+<figcaption>My table for the Douyin account activity. Click the image to enlarge.</figcaption>
+</figure>
+<h4>What was difficult?</h4>
+<p>Some posts could fit more than one category. A concert with friends could be Friends or Music/Sport/Film. I had to choose the main focus, so my own understanding affected the results. Lifestyle was also very broad: I used it for selfies, outfits and personal gaming posts, even though these are quite different.</p>
+<h4>What I learned</h4>
+<p>Putting posts into categories makes them easier to compare, but it also removes context. A person might post mostly about music without spending most of their life on music. The posts show what someone chooses to share, rather than a complete picture of their identity.</p>
+<p class="reference">Reading: Cheney-Lippold, J. (2017), <em>We Are Data</em>, Introduction; Sumpter, D. (2018), <em>Outnumbered</em>, Chapter 3. Workshop: COMM5780M Week 6.</p>
+<h4>Connecting the task to algorithmic identity</h4><p>This helped me think about who decides which labels describe a person. I used the categories from class and made my own choices. I did not copy the Douyin system. My table cannot tell me how Douyin labels these accounts. It did help me see what can get lost when a few labels are used to describe someone. This is the question I want to connect to Cheney-Lippold’s discussion of algorithmic identity.</p></article>
+<article id="week-07">
+<p class="label">Week 07 / Reflective pause</p>
+<h3>What made me suspect AI?</h3>
+<p>In the secret task, we tried to judge whether writing came from AI. In one example, I noticed lots of quotation marks and similar sentence patterns. I thought these might be clues. Later, the teachers said all the texts came from student work. Each had received at least a 2:1 in the previous two years.</p>
+<p>I had relied on my idea of what AI writing looks like. A writing style can seem like a clue, but it does not prove who wrote the text. The teachers did not explain every step of how each text was written. Still, the activity made me question my first judgement.</p>
+<p>This reminded me of the earlier task about categories. We choose which details matter before we give something a label. We can sound sure even when our reasons are weak. We were making our own judgements in class. We were not testing AI detection software.</p>
+<p>For my own work, I need to check sources and explain my ideas. I also need to be clear about how I use AI tools. The task helped me understand the feedback on my website. I need to explain why something matters, as well as say what I did.</p>
+<p class="reference">Context: COMM5780M Secret Task and the teaching team’s reveal. Connection: classification and data, explored in the Week 4 reading by D’Ignazio and Klein (2020).</p>
+</article>
+<article id="week-08">
+<p class="label">Week 08 / Digital ecologies and practices</p>
+<h3>From LT8 to the café</h3>
+<p>We started with activities that made us notice our senses, including the smell of fruit. We then walked from the teaching room to the café. We paid attention to sounds, smells and how the place felt. Our group drew a map from LT8 to Café Nero.</p>
+<figure class="dataset-figure"><a class="dataset-link" href="week-8-sensory-map.jpg" rel="noopener" target="_blank"><img alt="Hand-drawn route from LT8 to Café Nero, using black marks for sound, orange for coffee smell and red for other smells." loading="lazy" src="week-8-sensory-map.jpg"/></a><figcaption>Our group’s sensory map of the route from LT8 to the café. Click the image to enlarge.</figcaption></figure>
+<p>The map includes footsteps, chatting, the coffee machine and doors opening and closing. We used coloured lines for coffee and other smells. We wanted to show how we experienced the route, as well as where we walked.</p>
+<h4>Representing a sensory experience</h4>
+<p>It was difficult to put sounds and smells on paper. The black lines stand for sound. They are not measured sound waves. Colours and words stand for smells, but a reader cannot smell the coffee through the image. We had to choose what to include.</p>
+<p>The course ideas about soundscape and deep listening helped me think about this. Paying attention made ordinary sounds more noticeable. But my map only shows part of the experience. Sharing it as an image lets others see our notes. It cannot give them the same experience of being there.</p>
+<p class="reference">Related course texts: Schafer, R.M. (1994), <em>The Soundscape</em>. Oliveros, P. (2005), <em>Deep Listening</em>. Theme: digital ecologies and relations between bodies, places and technologies.</p>
+</article>
+<article id="week-09">
+<p class="label">Week 09 / Senses and sensing</p>
+<h3>Making connections with plants</h3>
+<p>We tried a simple switch and sensor setup. We tested fingers together, fingers with plants, and plants with other plants. The photos show the wires, clips and foil we used. The red and green colours reminded me of Christmas.</p>
+<div class="sensing-gallery">
+<figure><a class="dataset-link" href="week-9-plant-switch.jpg" rel="noopener" target="_blank"><img alt="Wires and clips connecting plants in the class experiment." loading="lazy" src="week-9-plant-switch.jpg"/></a><figcaption>Plant to plant connection. Click to enlarge.</figcaption></figure>
+<figure><a class="dataset-link" href="week-9-finger-plant.jpg" rel="noopener" target="_blank"><img alt="Fingers touching contacts connected to the plant setup." loading="lazy" src="week-9-finger-plant.jpg"/></a><figcaption>Finger to plant connection. Click to enlarge.</figcaption></figure>
+</div>
+<h4>What does a response tell us?</h4>
+<p>This made me think about what a signal means. If the equipment responds, we still need to ask what caused it. We need to know how the parts are connected. A response does not tell us what a plant feels or wants.</p>
+<p>I also wondered why a result from a device can seem more trustworthy than what I notice myself. Both can give useful information. Neither tells us everything. Our hands, the plant and the equipment were all part of the test.</p>
+<p>The reading by Gabrys gives me another way to think about sensing and the environment. The equipment is part of how we notice and describe the plant. I need to separate what I saw in the test from what I think it means.</p>
+<p class="reference">Related course reading: Gabrys, J. (2018), Sensing Lichens: From Ecological Microcosms to Environmental Subjects, <em>Third Text</em>, 32(2 to 3), pp. 350 to 367.</p>
+</article>
+<article id="week-10">
+<p class="label">Week 10 / Interactive narratives</p>
+<h3>This Phone Demands a Nap</h3>
+<p>Our group made a story from the point of view of a phone. Its owner uses it for fifteen hours a day. By three in the afternoon, it is too hot and wants a rest. We wanted the story to be funny and show daily phone use from a different side.</p>
+<p>We started the story in class but did not finish it. I continued working on it after class and finished it then.</p>
+<figure class="dataset-figure"><a class="dataset-link" href="week-10-story-plan.png" rel="noopener" target="_blank"><img alt="Decision tree for This Phone Demands a Nap: two main branches lead through four choices to three endings." loading="lazy" src="week-10-story-plan.png"/></a><figcaption>The decision tree for our phone story, showing ten nodes and three endings. Click the image to enlarge.</figcaption></figure>
+<h4>Choices and their limits</h4>
+<p>At first, the phone can go on strike or call an app meeting. Later, it can send a bill or let the weather app speak. Two paths lead to the same ending, where the phone gets a nap for three minutes. I learned that different choices can still lead to the same result.</p>
+<p>The reader chooses a path, but we decide which options they get. This gives the reader some control, within the story we made. In class, we learned the term ergodic literature. It helped me think about how making choices becomes part of reading.</p>
+<h4>Giving a phone a voice</h4>
+<p>Giving the phone a voice made the story playful. It also made me think about how much we use our devices. We gave the phone human feelings for the story. That does not mean a phone really feels tired. This viewpoint also leaves out other parts of the story, such as the people who make phones.</p>
+<p class="reference">Course connections: Jordan, S. (2019), <em>Postdigital Storytelling</em>, pp. 75 to 83. the workshop discussion of Aarseth’s concept of ergodic literature and procedural authorship.</p>
+</article>
+</section>
+<section id="work">
+<h2>Work in progress</h2>
+<p class="label">HTML / CSS</p>
+<h3>My first portfolio website</h3>
+<p>This website brings together my work from Semester 1. It includes webpages, data tasks, a sensory map, experiments with plants and an interactive story. I use the journal to explain what I tried and what I learned.</p>
+</section>
+</main>
+<footer><span>Jingqi Shao / Sylvia</span><a href="#top">Back to top</a></footer>
 </body>
 </html>

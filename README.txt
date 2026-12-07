@@ -1,6 +1,5 @@
-COMM5780M website — Week 06 update
+COMM5780M Semester 1 portfolio
 
-Open index.html to preview.
-Upload all files in this folder to the root of your existing GitHub Pages repository, replacing files with the same names. Keep week-6-account-table.png beside index.html.
+Upload all files inside this folder to the root of your existing GitHub Pages repository. Keep index.html and style.css together with the images. Do not upload the ZIP itself.
 
-Week 06 now uses the supplied table screenshot and a shorter reflection. The scatter plot and the next-step section have been removed. Earlier weeks are unchanged.
+The Week 10 entry records that the group began the story in class and Sylvia completed it afterwards. The supplied decision-tree image is included; no playable story file was supplied, so no game download or play link has been added.
